@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tarish-ink: #141414;
+  --color-tarish-surface: #1f1f1e;
+  --color-tarish-gold: #d4ca2b;
+  --color-tarish-gold-bright: #e2d836;
+  --color-tarish-gold-deep: #aba218;
+  --color-tarish-canvas: #f8f8f5;
+  --color-tarish-muted: #52524c;
+  --color-tarish-line: #e4e4dd;
+  --color-whatsapp: #128c46;
+  --color-whatsapp-hover: #0e7339;
+  --font-display: "Outfit", "Cairo", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Cairo", sans-serif;
+  --font-arabic: "Cairo", "Plus Jakarta Sans", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-tarish-canvas);
+  color: var(--color-tarish-ink);
+  overflow-x: hidden;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-arabic);
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+h4 {
+  font-family: var(--font-display);
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] .font-display {
+  font-family: var(--font-arabic);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tarish — Al Tarish Express Delivery Services",
+  "description": "Fast, reliable same-day, VIP, e-commerce, and corporate delivery services across all seven UAE emirates by Al Tarish Express Delivery Services (Tarish).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
