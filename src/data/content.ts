@@ -25,11 +25,11 @@ export interface ServiceBlock {
 }
 
 export const PHOTOS = {
-  heroVan: '/src/assets/images/hero_tarish_van_1798542350577.jpg',
-  sameDay: '/src/assets/images/sameday_tarish_courier_1798542349971.jpg',
-  ecommerceTeam: '/src/assets/images/ecommerce_tarish_team_1798542351632.jpg',
-  corporateCourier: '/src/assets/images/corporate_tarish_courier_1798542352054.jpg',
-  homeDoorstep: '/src/assets/images/home_tarish_doorstep_1798542353581.jpg',
+  heroVan: '/src/assets/images/hero_tarish_v2_1798669760616.jpg',
+  sameDay: '/src/assets/images/sameday_tarish_v2_1798669762770.jpg',
+  ecommerceTeam: '/src/assets/images/ecommerce_tarish_v2_1798669764036.jpg',
+  corporateCourier: '/src/assets/images/corporate_tarish_v2_1798669764585.jpg',
+  homeDoorstep: '/src/assets/images/home_tarish_v2_1798669764910.jpg',
 } as const;
 
 export const SITE_CONTENT = {
@@ -343,7 +343,7 @@ export const SITE_CONTENT = {
     heading: 'موقعنا وحساباتنا الرسمية',
     description: 'تواصل معنا مباشرة أو قم بزيارة موقع شركة طارش على خرائط جوجل وتابعنا على إنستغرام.',
     mapsLabel: 'الموقع على خرائط جوجل',
-    instagramLabel: 'إنستغرام @altarishexpress',
+    instagramLabel: 'إنستغرام @tarish.delivery',
     whatsappLabel: 'واتساب 0501601068',
   },
   footer: {

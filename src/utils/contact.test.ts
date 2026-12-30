@@ -13,8 +13,11 @@ test('company contact constants match Al Tarish Express details', () => {
   assert.equal(COMPANY_PHONE_DISPLAY, '0501601068');
   assert.equal(COMPANY_TEL_URL, 'tel:+971501601068');
   assert.equal(WHATSAPP_BASE_URL, 'https://wa.me/971501601068');
-  assert.equal(INSTAGRAM_URL, 'https://www.instagram.com/altarishexpress/');
-  assert.equal(MAPS_LOCATION_URL, 'https://maps.app.goo.gl/MKjTE8okwvAmdpTX9?g_st=awb');
+  assert.equal(
+    INSTAGRAM_URL,
+    'https://www.instagram.com/tarish.delivery?utm_source=qr&fqnt=MW8wYmh4cWc2ZTkwbw=='
+  );
+  assert.equal(MAPS_LOCATION_URL, 'https://maps.app.goo.gl/5H5GHypggxJCP9rx8?g_st=awb');
 });
 
 test('buildWhatsAppUrl returns clean base URL or encoded Arabic message', () => {

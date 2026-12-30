@@ -86,7 +86,8 @@ export function TestimonialsAndContact() {
               className="inline-flex min-h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#D4D4CC] bg-white px-6 py-2.5 text-sm font-bold text-[#141414] transition-colors hover:border-[#141414] hover:bg-[#F8F8F5]"
             >
               <Instagram className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span>{SITE_CONTENT.contactSection.instagramLabel}</span>
+              <span>إنستغرام</span>
+              <span dir="ltr">@tarish.delivery</span>
             </a>
 
             <a
@@ -124,7 +125,7 @@ export function TestimonialsAndContact() {
                 className="inline-flex items-center gap-2 hover:text-[#E2D836]"
               >
                 <Instagram className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>@altarishexpress</span>
+                <span dir="ltr">@tarish.delivery</span>
               </a>
               <a
                 href={MAPS_LOCATION_URL}
